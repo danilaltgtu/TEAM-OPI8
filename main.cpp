@@ -5,7 +5,7 @@
 // #include "rusakov.h"
 // #include "chernikov.h"
 // #include "kolobrodov.h"
-// #include "tkachenko.h"
+#include "tkachenko.h"
 // === КОНЕЦ БЛОКА ПОДКЛЮЧЕНИЙ ===
 using namespace std;
 int main() {
@@ -13,12 +13,32 @@ int main() {
 	do {
 		cout << "\n=== Командный проект: сборник расчётов ===\n";
 		// === БЛОК МЕНЮ: каждый участник добавляет свои пункты ===
+		cout << "8. Выход\n";
+		cout << "9. Выход\n";
+		cout << "10. Выход\n";
 		// === КОНЕЦ БЛОКА МЕНЮ ===
 		cout << "0. Выход\n";
 		cout << "Выберите пункт: ";
 		cin >> choice;
 		switch (choice) {
 			// === БЛОК ОБРАБОТКИ: каждый участник добавляет свои case ===
+		case 8:
+			cout << "Введите массу m (кг) и ускорение a (м/с^2): ";
+			cin >> m >> a;
+			cout << "Сила F = " << force(m, a) << " Н\n";
+			break;
+
+		case 9:
+			cout << "Введите силу F (Н) и массу m (кг): ";
+			cin >> F >> m;
+			cout << "Ускорение a = " << acceleration(F, m) << " м/с^2\n";
+			break;
+
+		case 10:
+			cout << "Введите силу F (Н) и ускорение a (м/с^2): ";
+			cin >> F >> a;
+			cout << "Масса m = " << mass(F, a) << " кг\n";
+			break;
 			// === КОНЕЦ БЛОКА ОБРАБОТКИ ===
 		case 0:
 			cout << "Работа завершена.\n";
