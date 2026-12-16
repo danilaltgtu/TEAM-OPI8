@@ -1,5 +1,7 @@
 #include "rusakov.h"
 #include <cmath>
+
+const double PI = 3.14159265358979323846;
 // Площадь эллипса: S = pi * a * b
 double ellipseArea(double a, double b) {
     if (a <= 0 || b <= 0) {
