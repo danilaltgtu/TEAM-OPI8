@@ -2,7 +2,7 @@
 // Команда: Русаков (в. 19, техлид), Колобродов (в. 11), Черников (в. 25), Ткаченко (в. 23).
 #include <iostream>
 // === БЛОК ПОДКЛЮЧЕНИЙ: каждый участник добавляет свой заголовочный файл ===
-// #include "rusakov.h"
+#include "rusakov.h"
 // #include "chernikov.h"
 // #include "kolobrodov.h"
 #include "tkachenko.h"
@@ -13,6 +13,8 @@ int main() {
 	do {
 		cout << "\n=== Командный проект: сборник расчётов ===\n";
 		// === БЛОК МЕНЮ: каждый участник добавляет свои пункты ===
+		cout << "1. Выход\n";
+		cout << "2. Выход\n";
 		cout << "8. Выход\n";
 		cout << "9. Выход\n";
 		cout << "10. Выход\n";
@@ -22,6 +24,16 @@ int main() {
 		cin >> choice;
 		switch (choice) {
 			// === БЛОК ОБРАБОТКИ: каждый участник добавляет свои case ===
+		case 1:
+			cout << "Введите полуось a: "; cin >> a;
+			cout << "Введите полуось b: "; cin >> b;
+			cout << "Площадь = " << ellipseArea(a, b) << endl;
+			break;
+		case 2:
+			cout << "Введите полуось a: "; cin >> a;
+			cout << "Введите полуось b: "; cin >> b;
+			cout << "Периметр = " << ellipsePerimeter(a, b) << endl;
+			break;
 		case 8:
 			cout << "Введите массу m (кг) и ускорение a (м/с^2): ";
 			cin >> m >> a;
