@@ -1,5 +1,6 @@
 #include "rusakov.h"
 #include <cmath>
+using namespace std;
 
 const double PI = 3.14159265358979323846;
 // Площадь эллипса: S = pi * a * b
