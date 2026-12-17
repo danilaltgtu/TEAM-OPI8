@@ -40,24 +40,21 @@ int main() {
 			cout << "Введите полуось b: "; cin >> b;
 			cout << "Периметр = " << ellipsePerimeter(a, b) << endl;
 			break;
-		case 3: {
+		case 3:
 			cout << "Введите массу m (> 0): "; cin >> m;
 			cout << "Введите высоту h (> 0): "; cin >> h;
             cout << "Потенциальная энергия E = " << potentialEnergy(m, h) << endl;
             break;
-            }
-        case 4: {
+        case 4:
 			cout << "Введите энергию E (> 0): "; cin >> E;
 			cout << "Введите массу m (> 0): "; cin >> m;
             cout << "Высота через энергию h = " << heightFromEnergy(E, m) << endl;
             break;
-            }
-        case 5: {
+        case 5:
 			cout << "Введите энергию E (> 0): "; cin >> E;
 			cout << "Введите высоту h (> 0): "; cin >> h;
             cout << "Mасса через энергию m = " << massFromEnergy(E, h) << endl;
             break;
-            }
 		case 6:
 			cout << "Введите сторону a: ";
 			cin >> a;
