@@ -1,6 +1,9 @@
 #include "chernikov.h"
+#include <iostream>
 #include <cmath>
 using namespace std;
+
+const double G = 9.81;
 
 double potentialEnergy(double& m, double& h) {
     do {

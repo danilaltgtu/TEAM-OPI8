@@ -1,5 +1,7 @@
 #include "kolobrodov.h"
 #include <cmath>
+#include <iostream>
+using namespace std;
 // Площадь правильного шестиугольника со стороной a
 double hexagonArea(double a) {
     if (a <= 0) {
