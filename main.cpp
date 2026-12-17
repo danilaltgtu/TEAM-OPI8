@@ -4,7 +4,7 @@
 // === БЛОК ПОДКЛЮЧЕНИЙ: каждый участник добавляет свой заголовочный файл ===
 #include "rusakov.h"
 #include "chernikov.h"
-// #include "kolobrodov.h"
+#include "kolobrodov.h"
 #include "tkachenko.h"
 // === КОНЕЦ БЛОКА ПОДКЛЮЧЕНИЙ ===
 using namespace std;
