@@ -9,6 +9,7 @@
 // === КОНЕЦ БЛОКА ПОДКЛЮЧЕНИЙ ===
 using namespace std;
 int main() {
+	setlocale(LC_ALL, "Russian");
 	int choice;
 	double a, b, m, h, E, F;
 	do {
