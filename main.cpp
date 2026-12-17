@@ -3,7 +3,7 @@
 #include <iostream>
 // === БЛОК ПОДКЛЮЧЕНИЙ: каждый участник добавляет свой заголовочный файл ===
 #include "rusakov.h"
-// #include "chernikov.h"
+#include "chernikov.h"
 // #include "kolobrodov.h"
 #include "tkachenko.h"
 // === КОНЕЦ БЛОКА ПОДКЛЮЧЕНИЙ ===
@@ -13,13 +13,16 @@ int main() {
 	do {
 		cout << "\n=== Командный проект: сборник расчётов ===\n";
 		// === БЛОК МЕНЮ: каждый участник добавляет свои пункты ===
-		cout << "1. Вычислить площадь\n";
-		cout << "2. Вычислить периметр\n";
+		cout << "1. Вычислить площадь (Эллипс)\n";
+		cout << "2. Вычислить периметр (Эллипс)\n";
+		cout << "3. Потенциальная энергия (E = m * g * h)\n";
+		cout << "4. Высота через энергию (h = E / (m * g))\n";
+		cout << "5. Масса через энергию (m = E / (g * h))\n";
 		cout << "6. Площадь (Правильного шестиугольника)\n";
 		cout << "7. Периметр (Правильного шестиугольника)\n";
-		cout << "8. Выход\n";
-		cout << "9. Выход\n";
-		cout << "10. Выход\n";
+		cout << "8. Найти силу (F = m * a)\n";
+		cout << "9. Найти ускорение (a = F / m)\n";
+		cout << "10. Найти массу (m = F / a)\n";
 		// === КОНЕЦ БЛОКА МЕНЮ ===
 		cout << "0. Выход\n";
 		cout << "Выберите пункт: ";
@@ -36,6 +39,21 @@ int main() {
 			cout << "Введите полуось b: "; cin >> b;
 			cout << "Периметр = " << ellipsePerimeter(a, b) << endl;
 			break;
+		case 3: {
+            double res = potentialEnergy(m, h);
+            cout << "Потенциальная энергия E = " << res << " Дж\n";
+            break;
+            }
+        case 4: {
+            double res = heightFromEnergy(E, m);
+            cout << "Высота h = " << res << " м\n";
+            break;
+            }
+        case 5: {
+            double res = massFromEnergy(E, h);
+            cout << "Масса m = " << res << " кг\n";
+            break;
+            }
 		case 6:
 			cout << "Введите сторону a: ";
 			cin >> a;
@@ -51,7 +69,6 @@ int main() {
 			cin >> m >> a;
 			cout << "Сила F = " << force(m, a) << " Н\n";
 			break;
-
 		case 9:
 			cout << "Введите силу F (Н) и массу m (кг): ";
 			cin >> F >> m;
