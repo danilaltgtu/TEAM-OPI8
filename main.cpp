@@ -41,18 +41,21 @@ int main() {
 			cout << "Периметр = " << ellipsePerimeter(a, b) << endl;
 			break;
 		case 3: {
-            double res = potentialEnergy(m, h);
-            cout << "Потенциальная энергия E = " << res << " Дж\n";
+			cout << "Введите массу m (> 0): "; cin >> m;
+			cout << "Введите высоту h (> 0): "; cin >> h;
+            cout << "Потенциальная энергия E = " << potentialEnergy(m, h) << endl;
             break;
             }
         case 4: {
-            double res = heightFromEnergy(E, m);
-            cout << "Высота h = " << res << " м\n";
+			cout << "Введите энергию E (> 0): "; cin >> E;
+			cout << "Введите массу m (> 0): "; cin >> m;
+            cout << "Высота через энергию h = " << heightFromEnergy(E, m) << endl;
             break;
             }
         case 5: {
-            double res = massFromEnergy(E, h);
-            cout << "Масса m = " << res << " кг\n";
+			cout << "Введите энергию E (> 0): "; cin >> E;
+			cout << "Введите высоту h (> 0): "; cin >> h;
+            cout << "Mасса через энергию m = " << massFromEnergy(E, h) << endl;
             break;
             }
 		case 6:
