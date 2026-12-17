@@ -1,5 +1,6 @@
 #include "kolobrodov.h"
 #include <cmath>
+#include <clocale>
 #include <iostream>
 using namespace std;
 // Площадь правильного шестиугольника со стороной a
