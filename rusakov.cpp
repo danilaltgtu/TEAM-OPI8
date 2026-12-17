@@ -1,5 +1,6 @@
 #include "rusakov.h"
 #include <cmath>
+#include <clocale>
 #include <iostream>
 using namespace std;
 
