@@ -10,7 +10,7 @@
 using namespace std;
 int main() {
 	int choice;
-	double a, b, m, h, E;
+	double a, b, m, h, E, F;
 	do {
 		cout << "\n=== Командный проект: сборник расчётов ===\n";
 		// === БЛОК МЕНЮ: каждый участник добавляет свои пункты ===
