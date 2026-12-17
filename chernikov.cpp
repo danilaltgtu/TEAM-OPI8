@@ -1,5 +1,6 @@
 #include "chernikov.h"
 #include <iostream>
+#include <clocale>
 #include <cmath>
 using namespace std;
 
